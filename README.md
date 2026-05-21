@@ -1,5 +1,3 @@
-# portfolio-simple-website.
-
 My Portfolio Website
 
 A simple and responsive personal portfolio website built using HTML and CSS. This project showcases my profile, skills, and contact information through a clean and user-friendly design.
